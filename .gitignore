@@ -1,0 +1,7 @@
+# Local config containing credentials — never commit
+config.json
+
+# Certificate files
+*.pfx
+*.p12
+*.cer
